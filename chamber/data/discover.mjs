@@ -11,8 +11,8 @@ export const places = [
   {
     "id": 2,
     "name": "Cristo Rey",
-    "address": "Cerro de Cubitos, Pachuca, Hgo.",
-    "description": "A monumental statue of Christ on a hilltop with wide views of the city and the valley. A favorite sunset spot for families.",
+    "address": "Cerro de Santa Apolonia, Pachuca, Hgo.",
+    "description": "A 33-meter stone statue of Christ on Cerro de Santa Apolonia. The terrace around its base is a popular lookout over Pachuca.",
     "image": "images/discover/cristo-rey.webp",
     "alt": "Large statue of Christ on a hill above Pachuca"
   },
@@ -35,8 +35,8 @@ export const places = [
   {
     "id": 5,
     "name": "Barrio de Palmitas",
-    "address": "Colonia Palmitas, Mineral de la Reforma, Hgo.",
-    "description": "A hillside neighborhood painted in bright colors that has become one of the region's best-known photo stops.",
+    "address": "Colonia Palmitas, Pachuca, Hgo.",
+    "description": "Hundreds of hillside houses painted as one huge mural in 2014, turning Palmitas into one of Mexico's most colorful photo stops.",
     "image": "images/discover/barrio-de-palmitas.webp",
     "alt": "Colorful houses covering a hillside"
   },
