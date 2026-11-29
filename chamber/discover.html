@@ -3,25 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Directory | Pachuca Chamber of Commerce</title>
-  <meta name="description" content="Browse the business directory of the Pachuca Chamber of Commerce: local restaurants, shops, mining heritage tours and services in Pachuca, Hidalgo.">
+  <title>Discover Pachuca | Pachuca Chamber of Commerce</title>
+  <meta name="description" content="Discover eight places to visit in Pachuca and nearby: landmarks, museums, nature and local food, selected by the Pachuca Chamber of Commerce.">
   <meta name="author" content="Aaron Ali Pazaran Hernandez">
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Directory | Pachuca Chamber of Commerce">
-  <meta property="og:description" content="Browse member businesses of the Pachuca Chamber of Commerce: restaurants, shops, tours and services in Pachuca, Hidalgo.">
+  <meta property="og:title" content="Discover Pachuca | Pachuca Chamber of Commerce">
+  <meta property="og:description" content="Explore eight places of interest in Pachuca, from the Reloj Monumental to Hidalgo\'s mountains, waterfalls and traditional pastes.">
   <meta property="og:image" content="https://4treyhur.github.io/wdd231/chamber/images/og-image.png">
-  <meta property="og:url" content="https://4treyhur.github.io/wdd231/chamber/directory.html">
+  <meta property="og:url" content="https://4treyhur.github.io/wdd231/chamber/discover.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles/directory.css">
+  <link rel="stylesheet" href="styles/discover.css">
 
   <script defer src="https://www.googletagmanager.com/gtag/js?id=G-K19GHGGYZK"></script>
   <script defer src="scripts/analytics.js"></script>
   <script src="scripts/site.js" defer></script>
-  <script src="scripts/directory.js" defer></script>
   <script src="scripts/getdates.js" defer></script>
+  <script type="module" src="scripts/discover.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -41,23 +42,20 @@
     </div>
     <nav id="main-nav" aria-label="Main">
       <a href="index.html">Home</a>
-      <a href="directory.html" aria-current="page">Directory</a>
+      <a href="directory.html">Directory</a>
       <a href="join.html">Join</a>
-      <a href="discover.html">Discover</a>
+      <a href="discover.html" aria-current="page">Discover</a>
     </nav>
   </header>
 
   <main>
-	<h1>📅 Date Math (Days Between Dates)</h1>
-	<p>See the ⚙️<a href="https://codepen.io/blazzard-jason/pen/ExeBjab" target="_blank">Date.now() TimeStamp</a> &nbsp; pen for Date.now() information.</p>
-	<hr>
-	<p><span class="label">Date.now(): </span> <span id="today"></span> &nbsp;<span class="smaller">(milliseconds)</span></p>
-	<p><span class="label">Next Christmas: </span> <span id="christmas"></span> &nbsp; <span class="smaller">(milliseconds)</span></p>
-	<p><span class="label">🎄Christmas - Date: </span> <span id="christmasDate"></span></p>
-	<hr>
-	<p><span class="label">Days until Christmas: </span> <span id="daysleft"></span></p>
+    <h1>Discover Pachuca</h1>
+    <p class="intro">Eight places that make Pachuca and its surroundings worth a visit. Plan your day, then shop local on the way.</p>
 
-</main>
+    <p id="visit-message" class="panel visit" role="status"></p>
+
+    <section id="places" class="places" aria-label="Places of interest"></section>
+  </main>
 
   <footer class="site-footer">
     <address>
@@ -73,9 +71,9 @@
       <li><a href="https://www.instagram.com" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.500a4.500 4.500 0 1 1 0 9 4.500 4.500 0 0 1 0-9zm0 2a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5zM17.500 5.800a1.100 1.100 0 1 1 0 2.200 1.100 1.100 0 0 1 0-2.200z"/></svg></a></li>
     </ul>
     <div class="credits">
-      <p>WDD231 Directory Class Project</p>
-        <p>©<span id="year"></span> 🦗 Aaron Pazaran 🦗 Pachuca, México</p>
-        <p id="lastModified"></p>
+      <p>WDD231 Chamber Class Project</p>
+      <p>©<span id="year"></span> 🦗 Aaron Pazaran 🦗 Pachuca, México</p>
+      <p id="lastModified"></p>
     </div>
   </footer>
 </body>
