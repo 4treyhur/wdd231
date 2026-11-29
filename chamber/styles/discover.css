@@ -1,0 +1,35 @@
+/* Discover page (base, header, footer and panel colors live in directory.css) */
+h2 { font: 600 1.3rem/1.2 var(--font-head); }
+.panel { padding: 1rem 1.25rem; }
+.visit { margin-bottom: 1.5rem; font-weight: 600; }
+.visit:empty { display: none; }
+
+/* Named grid areas: one column on small screens, new arrangements on medium and large */
+.places { display: grid; gap: 1.5rem; grid-template-areas: "a" "b" "c" "d" "e" "f" "g" "h"; }
+.place:nth-child(1) { grid-area: a; }
+.place:nth-child(2) { grid-area: b; }
+.place:nth-child(3) { grid-area: c; }
+.place:nth-child(4) { grid-area: d; }
+.place:nth-child(5) { grid-area: e; }
+.place:nth-child(6) { grid-area: f; }
+.place:nth-child(7) { grid-area: g; }
+.place:nth-child(8) { grid-area: h; }
+
+.place { display: grid; gap: .75rem; align-content: start; text-align: center; }
+.place figure { overflow: hidden; border-radius: 8px; }
+.place img { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; }
+.place address { font-size: .9rem; font-style: normal; }
+.place button { justify-self: center; padding: .5rem 1.2rem; border: 2px solid var(--primary); border-radius: 6px; background: var(--bg); color: var(--text); font: 600 .95rem var(--font-body); cursor: pointer; }
+.place button:hover { background: var(--primary); color: var(--on-primary); }
+
+@media (min-width: 641px) {
+  .places { grid-template-columns: repeat(2, 1fr); grid-template-areas: "a a" "b c" "d e" "f f" "g h"; }
+}
+@media (min-width: 1025px) {
+  .places { grid-template-columns: repeat(4, 1fr); grid-template-areas: "a a b c" "a a d e" "f g g h"; }
+}
+/* Hover effect on images, not applied on mobile */
+@media (min-width: 641px) and (hover: hover) {
+  .place img { transition: transform .4s; }
+  .place figure:hover img { transform: scale(1.08); }
+}
